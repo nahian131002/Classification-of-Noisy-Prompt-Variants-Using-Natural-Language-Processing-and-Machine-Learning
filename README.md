@@ -1,0 +1,2 @@
+# Classification-of-Noisy-Prompt-Variants-Using-Natural-Language-Processing-and-Machine-Learning
+This project focuses on classifying AI text prompts into three categories: Invariant, Noisy, and Refinement. Using NLP techniques, prompts are cleaned, transformed into meaningful features, and processed through machine learning models to identify their categories and improve the understanding of user intentions.
